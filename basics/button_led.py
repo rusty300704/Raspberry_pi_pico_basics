@@ -12,4 +12,3 @@ while True:
     else:
         led.value(0)
 
- z#+z.zzl ´päzhhhr+t65-eu65
